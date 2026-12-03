@@ -181,6 +181,14 @@ class dariahshibboleth::config (
     content => template('dariahshibboleth/etc/shibboleth/shibboleth2.xml.erb'),
   }
 
+  file { '/etc/shibboleth/protocols.xml':
+    ensure  => file,
+    owner   => 'root',
+    group   => 'root',
+    mode    => '0644',
+    content => template('dariahshibboleth/etc/shibboleth/protocols.xml.erb'),
+  }
+
 }
 
 
